@@ -1,0 +1,27 @@
+# GUI相关
+customtkinter==5.2.2
+tkcalendar==1.6.1
+
+# 异步与网络请求
+aiohttp==3.10.5
+aiofiles==24.1.0
+requests==2.32.3
+async-timeout==4.0.3
+tenacity==9.0.0
+
+# 数据处理
+pandas==2.2.3
+openpyxl==3.1.5
+
+# 下载与进度显示
+tqdm==4.66.4
+
+# 日志与工具
+loguru==0.7.2
+
+# 视频下载/转码
+ffmpeg-python==0.2.0
+
+# 可选：绘图或数据库支持
+matplotlib==3.9.2
+SQLAlchemy==2.0.36
